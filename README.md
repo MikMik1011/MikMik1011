@@ -6,7 +6,7 @@ I'm a big believer in free and open-source software, and everything I make is FO
 
 Music is my other big passion, so when I'm not coding, I'm usually digging for new tracks or mixing techno.
 
-## Things I've built
+### Things I've built
 
 Most of my projects start with something small that annoys me.
 
@@ -16,10 +16,10 @@ Most of my projects start with something small that annoys me.
 
 I also build things for small local businesses, like booking and scheduling tools, when a friend of a friend needs one.
 
-## Work
+### Work
 
 Backend, mostly Node.js and Python, with PostgreSQL, MongoDB and Docker, and lately I've been learning Go. I spent three years at Moonstruck building backends and Web3 features, reviewing code for security, and teaching JavaScript to interns. I also made the Levi9 finals in 2023.
 
-## Say hi
+### Say hi
 
 [contact@misa.st](mailto:contact@misa.st) · [misa.st](https://misa.st) · [LinkedIn](https://linkedin.com/in/mikmik1011/) · [Buy me a coffee](https://ko-fi.com/MikMik1011)
