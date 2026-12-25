@@ -1,4 +1,4 @@
-Hi, I'm Miša, nice to meet you! 👋
+## Hi, I'm Miša, nice to meet you! 👋
 
 I'm a backend developer and CS master's student from Novi Sad, Serbia, where I'm diving into cybersecurity and reverse engineering. Mostly I take things apart to see how they work, especially things nobody bothered to document, and then build something useful from what I find.
 
